@@ -107,9 +107,6 @@ export default function Home() {
               <h1 className="text-4xl md:text-6xl font-bold text-primary drop-shadow-sm mb-2">
                 Will you be my Valentine?
               </h1>
-              <p className="text-muted-foreground text-lg md:text-xl font-body">
-                I promise to buy you chocolates and tell you you're pretty! 🌹
-              </p>
             </motion.div>
 
             <div className="flex flex-col md:flex-row items-center justify-center gap-6 mt-8 h-32 relative">
@@ -186,7 +183,7 @@ export default function Home() {
                   <Sparkles className="w-8 h-8" />
                 </div>
                 <h2 className="text-4xl font-bold text-primary mb-2 font-display">It's a Date!</h2>
-                <p className="text-muted-foreground font-body">Get ready for a magical evening ✨</p>
+                <p className="text-muted-foreground font-body">Get ready for a amazing day ✨</p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 font-body">
