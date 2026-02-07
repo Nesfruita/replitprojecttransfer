@@ -4,6 +4,7 @@ import confetti from "canvas-confetti";
 import { Heart, Calendar, Clock, MapPin, Sparkles, Check } from "lucide-react";
 import { useCreateResponse } from "@/hooks/use-responses";
 import { FloatingHearts } from "@/components/FloatingHearts";
+import catGif from "@assets/giphy_1770477628528.gif";
 
 export default function Home() {
   const [stage, setStage] = useState<"ask" | "celebrate" | "invite">("ask");
@@ -155,14 +156,23 @@ export default function Home() {
             initial={{ scale: 0.5, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 1.5, opacity: 0 }}
-            className="z-20 text-center"
+            className="z-20 text-center flex flex-col items-center gap-6"
           >
-            <h1 className="text-6xl md:text-8xl font-bold text-primary font-hand mb-4">
-              YAYYYYY! 🎉
-            </h1>
-            <p className="text-2xl text-foreground font-body">
-              Best. Day. Ever. ❤️
-            </p>
+            <motion.img 
+              src={catGif} 
+              alt="Love You Cat" 
+              className="w-64 h-64 rounded-2xl shadow-2xl border-4 border-white"
+              initial={{ y: 20 }}
+              animate={{ y: 0 }}
+            />
+            <div>
+              <h1 className="text-6xl md:text-8xl font-bold text-primary font-hand mb-4">
+                YAYYY!! I LOVE YOU &lt;3
+              </h1>
+              <p className="text-2xl text-foreground font-body">
+                Best. Day. Ever. ❤️
+              </p>
+            </div>
           </motion.div>
         )}
 
@@ -183,7 +193,7 @@ export default function Home() {
                   <Sparkles className="w-8 h-8" />
                 </div>
                 <h2 className="text-4xl font-bold text-primary mb-2 font-display">It's a Date!</h2>
-                <p className="text-muted-foreground font-body">Get ready for a amazing day ✨</p>
+                <p className="text-muted-foreground font-body">Get ready for an amazing day ✨</p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 font-body">
