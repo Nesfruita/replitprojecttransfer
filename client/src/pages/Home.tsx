@@ -59,7 +59,7 @@ export default function Home() {
     // Transition to invite after a delay
     setTimeout(() => {
       setStage("invite");
-    }, 5000);
+    }, 3000);
   };
 
   return (
@@ -213,7 +213,7 @@ export default function Home() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg text-foreground mb-1">Time</h3>
-                      <p className="text-muted-foreground">Pick you up at 11:30 PM</p>
+                      <p className="text-muted-foreground">Pick you up at 11:30 AM</p>
                     </div>
                   </div>
                 </div>
