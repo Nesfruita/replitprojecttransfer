@@ -5,6 +5,7 @@ import { Heart, Calendar, Clock, MapPin, Sparkles, Check } from "lucide-react";
 import { useCreateResponse } from "@/hooks/use-responses";
 import { FloatingHearts } from "@/components/FloatingHearts";
 import catGif from "@assets/giphy_1770477628528.gif";
+import valentineCat from "@assets/Untitled_design_(6)_1770534483949.png";
 
 export default function Home() {
   const [stage, setStage] = useState<"ask" | "celebrate" | "invite">("ask");
@@ -55,10 +56,10 @@ export default function Home() {
     };
     frame();
 
-    // Transition to invite after a short delay
+    // Transition to invite after a delay
     setTimeout(() => {
       setStage("invite");
-    }, 2500);
+    }, 5000);
   };
 
   return (
@@ -89,10 +90,8 @@ export default function Home() {
             >
               {/* Cute Cat Image */}
               <div className="relative inline-block">
-                {/* Descriptive comment for stock image */}
-                {/* Cute kitten looking up requesting with big eyes */}
                 <img 
-                  src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&h=600&fit=crop&q=80" 
+                  src={valentineCat} 
                   alt="Cute Kitten"
                   className="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full border-4 border-white shadow-xl mx-auto mb-6"
                 />
@@ -166,7 +165,7 @@ export default function Home() {
               animate={{ y: 0 }}
             />
             <div>
-              <h1 className="text-6xl md:text-8xl font-bold text-primary font-hand mb-4">
+              <h1 className="text-6xl md:text-8xl font-bold text-primary font-display mb-4">
                 YAYYY!! I LOVE YOU &lt;3
               </h1>
               <p className="text-2xl text-foreground font-body">
@@ -204,8 +203,7 @@ export default function Home() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg text-foreground mb-1">When</h3>
-                      <p className="text-muted-foreground">February 14th, 2025</p>
-                      <p className="text-sm font-semibold text-primary mt-1">Friday Night</p>
+                      <p className="text-muted-foreground">February 15th, 2026</p>
                     </div>
                   </div>
 
@@ -215,8 +213,7 @@ export default function Home() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg text-foreground mb-1">Time</h3>
-                      <p className="text-muted-foreground">Pick you up at 7:00 PM</p>
-                      <p className="text-sm text-muted-foreground italic">Don't be late! 😉</p>
+                      <p className="text-muted-foreground">Pick you up at 11:30 PM</p>
                     </div>
                   </div>
                 </div>
@@ -239,35 +236,9 @@ export default function Home() {
                     </div>
                     <div>
                       <h3 className="font-bold text-lg text-foreground mb-1">Dress Code</h3>
-                      <p className="text-muted-foreground">Cute & Comfy</p>
-                      <p className="text-sm text-muted-foreground">Bring a jacket!</p>
+                      <p className="text-muted-foreground">Cute & Baddie Vibes</p>
                     </div>
                   </div>
-                </div>
-              </div>
-
-              <div className="mt-8 pt-8 border-t border-pink-100">
-                <h3 className="text-xl font-bold text-center mb-6 font-display text-foreground">The Agenda</h3>
-                <div className="relative pl-8 space-y-8 before:absolute before:left-3 before:top-2 before:bottom-2 before:w-0.5 before:bg-pink-200">
-                  {[
-                    { time: "7:00 PM", title: "Pick Up", desc: "I'll be there with flowers 💐" },
-                    { time: "7:30 PM", title: "Dinner", desc: "Your favorite food at that nice place" },
-                    { time: "9:00 PM", title: "Stargazing Walk", desc: "Just us and the moon 🌙" },
-                    { time: "10:00 PM", title: "Sweet Treats", desc: "Dessert is mandatory! 🍦" }
-                  ].map((item, i) => (
-                    <motion.div 
-                      key={i}
-                      initial={{ opacity: 0, x: -20 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.5 + (i * 0.1) }}
-                      className="relative"
-                    >
-                      <div className="absolute -left-[29px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-white shadow-sm" />
-                      <div className="font-bold text-primary text-sm mb-1">{item.time}</div>
-                      <h4 className="font-bold text-foreground text-lg">{item.title}</h4>
-                      <p className="text-muted-foreground text-sm">{item.desc}</p>
-                    </motion.div>
-                  ))}
                 </div>
               </div>
 
